@@ -12,6 +12,8 @@
 
 ## Entrega 2
 
+[Video Sustentación Entrega 2](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/EZJLWtpFg8ZLshcNb-PxKUUBzdkPJssNNtSJSeyr3Y3jAg?e=upZH6l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
+
 [Escenarios y resultados de las pruebas de estrés.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196635/Escenarios.y.resultados.de.las.pruebas.de.estres.pdf)
 
 [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196636/Arquitectura.conclusiones.y.consideraciones.pdf)
