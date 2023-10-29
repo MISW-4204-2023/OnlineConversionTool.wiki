@@ -12,11 +12,11 @@
 
 ## Entrega 2
 
-[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196967/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+[Plan de Pruebas de Estrés API REST](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196967/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 
 [Video Sustentación Entrega 2](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/EZJLWtpFg8ZLshcNb-PxKUUBzdkPJssNNtSJSeyr3Y3jAg?e=upZH6l&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 
-[Escenarios y resultados de las pruebas de estrés.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196635/Escenarios.y.resultados.de.las.pruebas.de.estres.pdf)
+[Resultados - Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196635/Escenarios.y.resultados.de.las.pruebas.de.estres.pdf)
 
 [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13196636/Arquitectura.conclusiones.y.consideraciones.pdf)
 
