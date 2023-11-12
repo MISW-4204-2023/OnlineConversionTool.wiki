@@ -31,7 +31,7 @@
 
 [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13328685/Arquitectura.conclusiones.y.consideraciones.pdf)
 
-[Dashboard de los resultados de las pruebas de carga]()
+[Dashboard de los resultados de las pruebas de carga](https://misw-4204-2023.github.io/)
 
 
 
