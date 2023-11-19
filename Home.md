@@ -34,4 +34,13 @@
 [Dashboard de los resultados de las pruebas de carga](https://misw-4204-2023.github.io/)
 
 
+## Entrega 4
+
+[Video Sustentación Entrega 4](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_ninog12_uniandes_edu_co/ETgB3kvfANZGsE_QNB3b8rsB9yW4vs0YxK15n-yVnn0Kbw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=z2xE5w)
+
+[Resultados - Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13402234/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+
+
+[Arquitectura, conclusiones y consideraciones.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13402233/ARQUITECTURA.CONCLUSIONES.Y.CONSIDERACIONES.pdf)
+
 
