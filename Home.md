@@ -44,3 +44,10 @@
 [Arquitectura, conclusiones y consideraciones.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13402233/ARQUITECTURA.CONCLUSIONES.Y.CONSIDERACIONES.pdf)
 
 
+## Entrega 5
+
+[Video Sustentación Entrega 5](https://uniandes.sharepoint.com/:v:/s/EquipoXXAplicacionesMviles/Ed419hgA4bFOtoIcqespVy4BB68sJpqgFOQ3AGy31AA8hg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1FbWFpbCIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=lvXCWA)
+
+[Escenario y Pruebas de Estrés.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13537722/Escenario.y.Pruebas.de.Estres.pdf)
+
+[ARQUITECTURA CONCLUSIONES Y CONSIDERACIONES.pdf](https://github.com/MISW-4204-2023/OnlineConversionTool/files/13537723/ARQUITECTURA.CONCLUSIONES.Y.CONSIDERACIONES.pdf)
